@@ -1,0 +1,4 @@
+sistema de puntuacion para el higher lower
+cada vez que sea Jackpot la acumulacion de score debe ser mayor 
+
+guardar el high score en un file de tal modo que despues de cada sesion, si el score es mayor al almacenado este se sobreescribe 
